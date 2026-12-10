@@ -2000,6 +2000,36 @@ svg use {
   height: 20px;
 }
 
+.cert-icon-anthropic,
+.cert-icon-databricks,
+.cert-icon-aws,
+.cert-icon-microsoft {
+  border-color: transparent;
+  border-radius: 5px;
+}
+
+.cert-icon-anthropic {
+  background: #eeece6;
+  color: #141413;
+}
+
+.cert-icon-databricks {
+  background: #ff2a1a;
+  color: #fff;
+}
+
+.cert-icon-aws {
+  background: #000;
+}
+
+.cert-icon-aws svg {
+  width: 25px;
+}
+
+.cert-icon-microsoft {
+  background: #fff;
+}
+
 .cert-issuer {
   font-family: var(--font-mono);
   font-size: 12px;
@@ -2482,12 +2512,12 @@ svg use {
   gap: var(--space-6);
 }
 
-.cert-modal-body {
+.award-modal-body {
   padding: var(--space-4);
   text-align: center;
 }
 
-.cert-modal-image {
+.award-modal-image {
   max-width: 100%;
   max-height: 65vh;
   border-radius: var(--radius-md);

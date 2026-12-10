@@ -666,8 +666,8 @@
 
                             <div class="timeline-badges">
                                 <button class="award-btn" type="button"
-                                    data-cert="NCS_Cert_BestQualityAward.optimized.jpg"
-                                    data-cert-title="Best Quality Award — NCS" data-cert-issuer="NCS (IRAS) Singapore"
+                                    data-award-image="certs/NCS_Cert_BestQualityAward.optimized.jpg"
+                                    data-award-title="Best Quality Award — NCS" data-award-issuer="NCS (IRAS) Singapore"
                                     aria-label="View Best Quality Award certificate">
                                     <svg aria-hidden="true">
                                         <use href="#icon-award-quality"></use>
@@ -716,18 +716,20 @@
                             </ul>
 
                             <div class="timeline-badges">
-                                <button class="award-btn" type="button" data-cert="cert_fpt_best_perfrormance.jpg"
-                                    data-cert-title="Top Performer Award — FPT Software"
-                                    data-cert-issuer="FPT Software (Top 10 of 400 Engineers)"
+                                <button class="award-btn" type="button"
+                                    data-award-image="certs/cert_fpt_best_perfrormance.jpg"
+                                    data-award-title="Top Performer Award — FPT Software"
+                                    data-award-issuer="FPT Software (Top 10 of 400 Engineers)"
                                     aria-label="View Top Performer certificate">
                                     <svg aria-hidden="true">
                                         <use href="#icon-award-performer"></use>
                                     </svg>
                                     Top 10 of 400 Engineers
                                 </button>
-                                <button class="award-btn" type="button" data-cert="cert_platinum.optimized.jpg"
-                                    data-cert-title="Platinum Member — FPT Software"
-                                    data-cert-issuer="FPT Software (Top 3% of Engineers)"
+                                <button class="award-btn" type="button"
+                                    data-award-image="certs/cert_platinum.optimized.jpg"
+                                    data-award-title="Platinum Member — FPT Software"
+                                    data-award-issuer="FPT Software (Top 3% of Engineers)"
                                     aria-label="View Platinum Member certificate">
                                     <svg aria-hidden="true">
                                         <use href="#icon-award-platinum"></use>
@@ -1427,7 +1429,7 @@
                     <!-- Claude Certified Architect - Professional -->
                     <div class="cert-card">
                         <div class="cert-header">
-                            <div class="cert-icon-wrap" aria-hidden="true">
+                            <div class="cert-icon-wrap cert-icon-anthropic" aria-hidden="true">
                                 <svg aria-hidden="true">
                                     <use href="#icon-cert-anthropic"></use>
                                 </svg>
@@ -1450,9 +1452,9 @@
                     <!-- Microsoft DP-800 -->
                     <div class="cert-card">
                         <div class="cert-header">
-                            <div class="cert-icon-wrap" aria-hidden="true">
+                            <div class="cert-icon-wrap cert-icon-microsoft" aria-hidden="true">
                                 <svg aria-hidden="true">
-                                    <use href="#icon-user-badge"></use>
+                                    <use href="#icon-cert-microsoft"></use>
                                 </svg>
                             </div>
                             <span class="cert-issuer">Microsoft</span>
@@ -1473,9 +1475,9 @@
                     <!-- Microsoft AI-200 -->
                     <div class="cert-card">
                         <div class="cert-header">
-                            <div class="cert-icon-wrap" aria-hidden="true">
+                            <div class="cert-icon-wrap cert-icon-microsoft" aria-hidden="true">
                                 <svg aria-hidden="true">
-                                    <use href="#icon-user-badge"></use>
+                                    <use href="#icon-cert-microsoft"></use>
                                 </svg>
                             </div>
                             <span class="cert-issuer">Microsoft</span>
@@ -1496,7 +1498,7 @@
                     <!-- Databricks Certified Generative AI Engineer -->
                     <div class="cert-card">
                         <div class="cert-header">
-                            <div class="cert-icon-wrap" aria-hidden="true">
+                            <div class="cert-icon-wrap cert-icon-databricks" aria-hidden="true">
                                 <svg aria-hidden="true">
                                     <use href="#icon-cert-databricks"></use>
                                 </svg>
@@ -1519,7 +1521,7 @@
                     <!-- AWS SAA -->
                     <div class="cert-card">
                         <div class="cert-header">
-                            <div class="cert-icon-wrap" aria-hidden="true">
+                            <div class="cert-icon-wrap cert-icon-aws" aria-hidden="true">
                                 <svg aria-hidden="true">
                                     <use href="#icon-cert-aws"></use>
                                 </svg>
@@ -1542,7 +1544,7 @@
                     <!-- Claude Certified Architect - Foundations -->
                     <div class="cert-card">
                         <div class="cert-header">
-                            <div class="cert-icon-wrap" aria-hidden="true">
+                            <div class="cert-icon-wrap cert-icon-anthropic" aria-hidden="true">
                                 <svg aria-hidden="true">
                                     <use href="#icon-cert-anthropic"></use>
                                 </svg>
@@ -1760,31 +1762,27 @@
         </svg>
     </button>
 
-    <!-- MODAL 1: Certificate Preview Modal -->
-    <div id="certModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle"
+    <!-- MODAL 1: Award Preview Modal -->
+    <div id="awardModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="awardModalTitle"
         aria-hidden="true">
         <div class="modal-overlay" tabindex="-1"></div>
         <div class="modal-box modal-box-image">
-            <button class="modal-close-btn" type="button" aria-label="Close modal" id="certModalClose">
+            <button class="modal-close-btn" type="button" aria-label="Close modal">
                 <svg aria-hidden="true">
                     <use href="#icon-close"></use>
                 </svg>
             </button>
             <div class="modal-header">
                 <div>
-                    <h3 id="certModalTitle" class="modal-title">Certificate</h3>
-                    <p id="certModalIssuer" class="modal-subtitle">Issuer</p>
+                    <h3 id="awardModalTitle" class="modal-title">Award</h3>
+                    <p id="awardModalIssuer" class="modal-subtitle">Issuer</p>
                 </div>
             </div>
-            <div class="modal-body cert-modal-body">
-                <img id="certModalImg" alt="Certificate Preview" class="cert-modal-image" loading="lazy"
+            <div class="modal-body award-modal-body">
+                <img id="awardModalImage" alt="" class="award-modal-image" loading="lazy"
                     decoding="async">
             </div>
             <div class="modal-footer">
-                <a id="certModalVerifyBtn" target="_blank" rel="noopener noreferrer" class="btn btn-primary" hidden
-                    style="display: none;">
-                    Verify Credential Online
-                </a>
                 <button type="button" class="btn btn-secondary modal-cancel-btn">Close</button>
             </div>
         </div>
