@@ -7,7 +7,7 @@
     <meta name="description"
         content="Hai Nguyen Thai — Senior Software Engineer &amp; Distributed Systems Lead in Singapore. Architecting mission-critical backends, event-driven platforms at IRAS, and applied AI workflows.">
     <meta name="keywords"
-        content="Hai Nguyen Thai, Senior Software Engineer, Distributed Systems, Event Sourcing, CQRS, DDD, Kafka, .NET Core, AWS, Anthropic, Claude Certified Architect, IRAS, Applied AI, Singapore">
+        content="Hai Nguyen Thai, Senior Software Engineer, Distributed Systems, Event Sourcing, CQRS, DDD, Kafka, .NET Core, AWS, Databricks, Databricks Certified Generative AI Engineer, Anthropic, Claude Certified Architect, IRAS, Applied AI, Singapore">
     <meta name="author" content="Hai Nguyen Thai">
     <meta name="theme-color" content="#070A11">
     <meta name="color-scheme" content="dark light">
@@ -305,7 +305,7 @@
 
                                 <!-- Node 4: 100%  Ledger -->
                                 <div class="pipeline-node node-reconcile" tabindex="0" role="button"
-                                    aria-label="100%  Ledger: Zero data loss compliant">
+                                    aria-label="100% Ledger: Zero data loss compliant">
                                     <div class="node-badge">TARGET</div>
                                     <div class="node-name">Ledger</div>
                                     <div class="node-meta">Zero Data Loss &middot; Compliant</div>
@@ -388,7 +388,7 @@
                         <div class="proof-number">
                             <span class="counter-val" data-target="10">10</span><span class="accent-mark">M+</span>
                         </div>
-                        <div class="proof-label">Records Per Batch Window</div>
+                        <div class="proof-label">Records Processed Per Batch</div>
                         <p class="proof-text">Mission-critical financial microservices for Singapore's tax authority
                             (IRAS).</p>
                     </article>
@@ -666,8 +666,8 @@
 
                             <div class="timeline-badges">
                                 <button class="award-btn" type="button"
-                                    data-cert="NCS_Cert_BestQualityAward.optimized.jpg"
-                                    data-cert-title="Best Quality Award — NCS" data-cert-issuer="NCS (IRAS) Singapore"
+                                    data-award-image="certs/NCS_Cert_BestQualityAward.optimized.jpg"
+                                    data-award-title="Best Quality Award — NCS" data-award-issuer="NCS (IRAS) Singapore"
                                     aria-label="View Best Quality Award certificate">
                                     <svg aria-hidden="true">
                                         <use href="#icon-award-quality"></use>
@@ -716,18 +716,20 @@
                             </ul>
 
                             <div class="timeline-badges">
-                                <button class="award-btn" type="button" data-cert="cert_fpt_best_perfrormance.jpg"
-                                    data-cert-title="Top Performer Award — FPT Software"
-                                    data-cert-issuer="FPT Software (Top 10 of 400 Engineers)"
+                                <button class="award-btn" type="button"
+                                    data-award-image="certs/cert_fpt_best_perfrormance.jpg"
+                                    data-award-title="Top Performer Award — FPT Software"
+                                    data-award-issuer="FPT Software (Top 10 of 400 Engineers)"
                                     aria-label="View Top Performer certificate">
                                     <svg aria-hidden="true">
                                         <use href="#icon-award-performer"></use>
                                     </svg>
                                     Top 10 of 400 Engineers
                                 </button>
-                                <button class="award-btn" type="button" data-cert="cert_platinum.optimized.jpg"
-                                    data-cert-title="Platinum Member — FPT Software"
-                                    data-cert-issuer="FPT Software (Top 3% of Engineers)"
+                                <button class="award-btn" type="button"
+                                    data-award-image="certs/cert_platinum.optimized.jpg"
+                                    data-award-title="Platinum Member — FPT Software"
+                                    data-award-issuer="FPT Software (Top 3% of Engineers)"
                                     aria-label="View Platinum Member certificate">
                                     <svg aria-hidden="true">
                                         <use href="#icon-award-platinum"></use>
@@ -991,7 +993,7 @@
         <section id="skills" class="section skills-section">
             <div class="container">
                 <div class="section-header">
-                    <span class="section-kicker">Technical Arsenal</span>
+                    <span class="section-kicker">TECHNICAL</span>
                     <h2 class="section-title">Capability Matrix</h2>
                     <p class="section-subtitle">
                         Architectural patterns, engineering frameworks, and platform infrastructure I leverage in
@@ -1083,6 +1085,18 @@
                                 </svg>
                                 AI Agent Workflows &amp; Evals
                             </span>
+                            <span class="skill-tag">
+                                <svg class="skill-tag-icon" aria-hidden="true">
+                                    <use href="#icon-skill-tool-calling"></use>
+                                </svg>
+                                Tool Calling
+                            </span>
+                            <span class="skill-tag">
+                                <svg class="skill-tag-icon" aria-hidden="true">
+                                    <use href="#icon-skill-context-window"></use>
+                                </svg>
+                                Context Window &amp; Token Budgeting
+                            </span>
                         </div>
                     </div>
 
@@ -1138,18 +1152,6 @@
                                     <use href="#icon-skill-dapper"></use>
                                 </svg>
                                 Dapper
-                            </span>
-                            <span class="skill-tag">
-                                <svg class="skill-tag-icon" aria-hidden="true">
-                                    <use href="#icon-skill-tool-calling"></use>
-                                </svg>
-                                Tool Calling / Function Calling
-                            </span>
-                            <span class="skill-tag">
-                                <svg class="skill-tag-icon" aria-hidden="true">
-                                    <use href="#icon-skill-context-window"></use>
-                                </svg>
-                                Context Window &amp; Token Budgeting
                             </span>
                         </div>
                     </div>
@@ -1424,37 +1426,102 @@
                 </div>
 
                 <div class="certs-grid">
-                    <!-- Claude Certified Architect -->
+                    <!-- Claude Certified Architect - Professional -->
                     <div class="cert-card">
                         <div class="cert-header">
-                            <div class="cert-icon-wrap" aria-hidden="true">
+                            <div class="cert-icon-wrap cert-icon-anthropic" aria-hidden="true">
                                 <svg aria-hidden="true">
                                     <use href="#icon-cert-anthropic"></use>
                                 </svg>
                             </div>
                             <span class="cert-issuer">Anthropic</span>
                         </div>
-                        <h3 class="cert-name">Claude Certified Architect &ndash; Foundations</h3>
-                        <p class="cert-sub">Validation CCAR-F &middot; Agentic Architecture &amp; MCP</p>
+                        <h3 class="cert-name">Claude Certified Architect &ndash; Professional</h3>
                         <div class="cert-actions">
-                            <a href="https://www.credly.com/badges/b8cc5715-5f94-4f49-b5df-5fe6ea00c716/public_url" target="_blank"
+                            <a href="https://www.credly.com/badges/b734c151-5d28-4129-957b-d4703bd592d9" target="_blank"
                                 rel="noopener noreferrer" class="btn btn-sm btn-primary">
                                 Verify on Credly
                             </a>
-                            <button class="btn btn-sm btn-ghost btn-view-cert" type="button"
-                                data-cert-image="ClaudeCertifiedCertificate20261111-20-p8kzap.png"
-                                data-cert-title="Claude Certified Architect – Foundations"
-                                data-cert-issuer="Anthropic"
-                                data-cert-verify="https://www.credly.com/badges/b8cc5715-5f94-4f49-b5df-5fe6ea00c716/public_url">
-                                View Credential
-                            </button>
+                            <a href="certs/Claude%20Certified%20Architect%20-%20Professional.pdf" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+                                View Credential (PDF)
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Microsoft DP-800 -->
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <div class="cert-icon-wrap cert-icon-microsoft" aria-hidden="true">
+                                <svg aria-hidden="true">
+                                    <use href="#icon-cert-microsoft"></use>
+                                </svg>
+                            </div>
+                            <span class="cert-issuer">Microsoft</span>
+                        </div>
+                        <h3 class="cert-name">Microsoft Certified: SQL AI Developer</h3>
+                        <div class="cert-actions">
+                            <a href="https://learn.microsoft.com/api/credentials/share/en-us/thaihai-swe/4880B228F5FD7935?sharingId=F6ED8FD8A1CF0D8F"
+                                target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                Verify on Microsoft Learn
+                            </a>
+                            <a href="certs/DP-800.pdf" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-sm btn-ghost">
+                                View Credential (PDF)
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Microsoft AI-200 -->
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <div class="cert-icon-wrap cert-icon-microsoft" aria-hidden="true">
+                                <svg aria-hidden="true">
+                                    <use href="#icon-cert-microsoft"></use>
+                                </svg>
+                            </div>
+                            <span class="cert-issuer">Microsoft</span>
+                        </div>
+                        <h3 class="cert-name">Microsoft Certified: Azure AI Cloud Developer</h3>
+                        <div class="cert-actions">
+                            <a href="https://learn.microsoft.com/api/credentials/share/en-us/thaihai-swe/DCD2BF76B00BB3E3?sharingId=F6ED8FD8A1CF0D8F"
+                                target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                Verify on Microsoft Learn
+                            </a>
+                            <a href="certs/ai-200.pdf" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-sm btn-ghost">
+                                View Credential (PDF)
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Databricks Certified Generative AI Engineer -->
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <div class="cert-icon-wrap cert-icon-databricks" aria-hidden="true">
+                                <svg aria-hidden="true">
+                                    <use href="#icon-cert-databricks"></use>
+                                </svg>
+                            </div>
+                            <span class="cert-issuer">Databricks</span>
+                        </div>
+                        <h3 class="cert-name">Databricks Certified Generative AI Engineer</h3>
+                        <div class="cert-actions">
+                            <a href="https://credentials.databricks.com/200750436" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                Verify on Databricks
+                            </a>
+                            <a href="certs/Databricks%20Certified%20Generative%20AI%20Engineer%20Associate.pdf"
+                                target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+                                View Credential (PDF)
+                            </a>
                         </div>
                     </div>
 
                     <!-- AWS SAA -->
                     <div class="cert-card">
                         <div class="cert-header">
-                            <div class="cert-icon-wrap" aria-hidden="true">
+                            <div class="cert-icon-wrap cert-icon-aws" aria-hidden="true">
                                 <svg aria-hidden="true">
                                     <use href="#icon-cert-aws"></use>
                                 </svg>
@@ -1462,19 +1529,61 @@
                             <span class="cert-issuer">Amazon Web Services</span>
                         </div>
                         <h3 class="cert-name">AWS Certified Solutions Architect &ndash; Associate</h3>
-                        <p class="cert-sub">Validation SAA-C03 &middot; Cloud Architecture</p>
                         <div class="cert-actions">
                             <a href="https://www.credly.com/badges/34b9ed42-8404-4f80-ae94-08d3966c9b9d" target="_blank"
                                 rel="noopener noreferrer" class="btn btn-sm btn-primary">
                                 Verify on Credly
                             </a>
-                            <button class="btn btn-sm btn-ghost btn-view-cert" type="button"
-                                data-cert-image="AWS Certified Solutions Architect.optimized.jpg"
-                                data-cert-title="AWS Certified Solutions Architect"
-                                data-cert-issuer="Amazon Web Services"
-                                data-cert-verify="https://www.credly.com/badges/34b9ed42-8404-4f80-ae94-08d3966c9b9d">
-                                View Credential
-                            </button>
+                            <a href="certs/AWS%20Certified%20Solutions%20Architect%20-%20Associate%20certificate.pdf"
+                                target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost">
+                                View Credential (PDF)
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Claude Certified Architect - Foundations -->
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <div class="cert-icon-wrap cert-icon-anthropic" aria-hidden="true">
+                                <svg aria-hidden="true">
+                                    <use href="#icon-cert-anthropic"></use>
+                                </svg>
+                            </div>
+                            <span class="cert-issuer">Anthropic</span>
+                        </div>
+                        <h3 class="cert-name">Claude Certified Architect &ndash; Foundations</h3>
+                        <div class="cert-actions">
+                            <a href="https://www.credly.com/badges/b8cc5715-5f94-4f49-b5df-5fe6ea00c716/public_url"
+                                target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                Verify on Credly
+                            </a>
+                            <a href="certs/ClaudeCertifiedCertificate-F.pdf" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-sm btn-ghost">
+                                View Credential (PDF)
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- UC San Diego Data Structures -->
+                    <div class="cert-card">
+                        <div class="cert-header">
+                            <div class="cert-icon-wrap" aria-hidden="true">
+                                <svg aria-hidden="true">
+                                    <use href="#icon-education"></use>
+                                </svg>
+                            </div>
+                            <span class="cert-issuer">UC San Diego (Coursera)</span>
+                        </div>
+                        <h3 class="cert-name">Data Structures</h3>
+                        <div class="cert-actions">
+                            <a href="https://coursera.org/verify/9PRRDWUH63JC" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                                Verify on Coursera
+                            </a>
+                            <a href="certs/data-structure.optimized.jpg" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-sm btn-ghost">
+                                View Credential (Image)
+                            </a>
                         </div>
                     </div>
 
@@ -1489,72 +1598,18 @@
                             <span class="cert-issuer">Udacity</span>
                         </div>
                         <h3 class="cert-name">SQL Nanodegree Program</h3>
-                        <p class="cert-sub">Complex querying, normalization &amp; schema design</p>
                         <div class="cert-actions">
                             <a href="https://www.udacity.com/certificate/TFQLFKGX" target="_blank"
                                 rel="noopener noreferrer" class="btn btn-sm btn-primary">
                                 Verify on Udacity
                             </a>
-                            <button class="btn btn-sm btn-ghost btn-view-cert" type="button"
-                                data-cert-image="SQL Nanodegree Program.png" data-cert-title="SQL Nanodegree Program"
-                                data-cert-issuer="Udacity"
-                                data-cert-verify="https://www.udacity.com/certificate/TFQLFKGX">
-                                View Credential
-                            </button>
+                            <a href="certs/udacity-sql-nanodegree.pdf" target="_blank" rel="noopener noreferrer"
+                                class="btn btn-sm btn-ghost">
+                                View Credential (PDF)
+                            </a>
                         </div>
                     </div>
 
-                    <!-- UCSD Data Structures -->
-                    <div class="cert-card">
-                        <div class="cert-header">
-                            <div class="cert-icon-wrap" aria-hidden="true">
-                                <svg aria-hidden="true">
-                                    <use href="#icon-cert-ucsd"></use>
-                                </svg>
-                            </div>
-                            <span class="cert-issuer">UC San Diego (Coursera)</span>
-                        </div>
-                        <h3 class="cert-name">Data Structures</h3>
-                        <p class="cert-sub">Advanced algorithmic foundations, trees &amp; graphs</p>
-                        <div class="cert-actions">
-                            <a href="https://coursera.org/verify/9PRRDWUH63JC" target="_blank" rel="noopener noreferrer"
-                                class="btn btn-sm btn-primary">
-                                Verify on Coursera
-                            </a>
-                            <button class="btn btn-sm btn-ghost btn-view-cert" type="button"
-                                data-cert-image="data-structure.optimized.jpg" data-cert-title="Data Structures"
-                                data-cert-issuer="University of California San Diego"
-                                data-cert-verify="https://coursera.org/verify/9PRRDWUH63JC">
-                                View Credential
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- IBM Generative AI -->
-                    <div class="cert-card">
-                        <div class="cert-header">
-                            <div class="cert-icon-wrap" aria-hidden="true">
-                                <svg aria-hidden="true">
-                                    <use href="#icon-cert-ibm"></use>
-                                </svg>
-                            </div>
-                            <span class="cert-issuer">IBM (Coursera)</span>
-                        </div>
-                        <h3 class="cert-name">Generative AI for Software Developers</h3>
-                        <p class="cert-sub">LLM application patterns &amp; agentic engineering</p>
-                        <div class="cert-actions">
-                            <a href="https://coursera.org/verify/specialization/7T7FP3FT5DB6" target="_blank"
-                                rel="noopener noreferrer" class="btn btn-sm btn-primary">
-                                Verify on Coursera
-                            </a>
-                            <button class="btn btn-sm btn-ghost btn-view-cert" type="button"
-                                data-cert-image="Generative AI for Software Developers.optimized.jpg"
-                                data-cert-title="Generative AI for Software Developers" data-cert-issuer="IBM"
-                                data-cert-verify="https://coursera.org/verify/specialization/7T7FP3FT5DB6">
-                                View Credential
-                            </button>
-                        </div>
-                    </div>
                 </div>
 
 
@@ -1730,31 +1785,27 @@
         </svg>
     </button>
 
-    <!-- MODAL 1: Certificate Preview Modal -->
-    <div id="certModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle"
+    <!-- MODAL 1: Award Preview Modal -->
+    <div id="awardModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="awardModalTitle"
         aria-hidden="true">
         <div class="modal-overlay" tabindex="-1"></div>
         <div class="modal-box modal-box-image">
-            <button class="modal-close-btn" type="button" aria-label="Close modal" id="certModalClose">
+            <button class="modal-close-btn" type="button" aria-label="Close modal">
                 <svg aria-hidden="true">
                     <use href="#icon-close"></use>
                 </svg>
             </button>
             <div class="modal-header">
                 <div>
-                    <h3 id="certModalTitle" class="modal-title">Certificate</h3>
-                    <p id="certModalIssuer" class="modal-subtitle">Issuer</p>
+                    <h3 id="awardModalTitle" class="modal-title">Award</h3>
+                    <p id="awardModalIssuer" class="modal-subtitle">Issuer</p>
                 </div>
             </div>
-            <div class="modal-body cert-modal-body">
-                <img id="certModalImg" alt="Certificate Preview" class="cert-modal-image" loading="lazy"
+            <div class="modal-body award-modal-body">
+                <img id="awardModalImage" alt="" class="award-modal-image" loading="lazy"
                     decoding="async">
             </div>
             <div class="modal-footer">
-                <a id="certModalVerifyBtn" target="_blank" rel="noopener noreferrer" class="btn btn-primary" hidden
-                    style="display: none;">
-                    Verify Credential Online
-                </a>
                 <button type="button" class="btn btn-secondary modal-cancel-btn">Close</button>
             </div>
         </div>
@@ -1847,7 +1898,7 @@
                     </div>
                     <div class="cmd-item" role="option" data-action="nav" data-target="#certifications" tabindex="0">
                         <span class="cmd-item-icon">📜</span>
-                        <span class="cmd-item-label">Certifications &middot; Anthropic, AWS, IBM</span>
+                        <span class="cmd-item-label">Certifications &middot; Databricks, Anthropic, AWS</span>
                         <span class="cmd-item-hint">#certifications</span>
                     </div>
                     <div class="cmd-item" role="option" data-action="nav" data-target="#contact" tabindex="0">

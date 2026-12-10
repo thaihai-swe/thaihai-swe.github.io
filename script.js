@@ -10,7 +10,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initHeroVisualizer();
     initStatCounters();
     initProjectsModal();
-    initCertModal();
+    initAwardModal();
     initCommandPalette();
     initCopyEmail();
     initBackToTop();
@@ -427,47 +427,23 @@ function initProjectsModal() {
 }
 
 /* --------------------------------------------------------------------------
-   8. Certificate Preview Modal
+   8. Award Preview Modal
    -------------------------------------------------------------------------- */
-function initCertModal() {
-    const certModalCtrl = new ModalController('certModal');
-    const certButtons = document.querySelectorAll('.btn-view-cert, .award-btn');
+function initAwardModal() {
+    const modal = new ModalController('awardModal');
+    const titleEl = document.getElementById('awardModalTitle');
+    const issuerEl = document.getElementById('awardModalIssuer');
+    const imageEl = document.getElementById('awardModalImage');
+    if (!modal.modal || !titleEl || !issuerEl || !imageEl) return;
 
-    const titleEl = document.getElementById('certModalTitle');
-    const issuerEl = document.getElementById('certModalIssuer');
-    const imgEl = document.getElementById('certModalImg');
-    const verifyBtn = document.getElementById('certModalVerifyBtn');
-
-    certButtons.forEach((btn) => {
+    document.querySelectorAll('.award-btn').forEach((btn) => {
         btn.addEventListener('click', () => {
-            const isAward = btn.classList.contains('award-btn');
-            const imageSrc = btn.getAttribute('data-cert-image') || btn.getAttribute('data-cert');
-            const certTitle = btn.getAttribute('data-cert-title') || (isAward ? 'Award of Recognition' : 'Certificate of Achievement');
-            const certIssuer = btn.getAttribute('data-cert-issuer') || 'Accredited Authority';
-            const verifyUrl = !isAward ? btn.getAttribute('data-cert-verify') : null;
-
-            if (titleEl) titleEl.textContent = certTitle;
-            if (issuerEl) issuerEl.textContent = certIssuer;
-
-            if (imgEl && imageSrc) {
-                const resolvedPath = imageSrc.startsWith('certs/') ? imageSrc : `certs/${imageSrc}`;
-                imgEl.src = resolvedPath;
-                imgEl.alt = certTitle;
-            }
-
-            if (verifyBtn) {
-                if (verifyUrl && !isAward) {
-                    verifyBtn.href = verifyUrl;
-                    verifyBtn.hidden = false;
-                    verifyBtn.style.display = '';
-                } else {
-                    verifyBtn.removeAttribute('href');
-                    verifyBtn.hidden = true;
-                    verifyBtn.style.display = 'none';
-                }
-            }
-
-            certModalCtrl.open(btn);
+            const { awardImage, awardTitle, awardIssuer } = btn.dataset;
+            titleEl.textContent = awardTitle;
+            issuerEl.textContent = awardIssuer;
+            imageEl.src = awardImage;
+            imageEl.alt = awardTitle;
+            modal.open(btn);
         });
     });
 }
