@@ -2030,11 +2030,23 @@ svg use {
   background: #fff;
 }
 
+.cert-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-1) var(--space-2);
+}
+
 .cert-issuer {
   font-family: var(--font-mono);
   font-size: 12px;
   font-weight: 600;
   color: var(--accent);
+}
+
+.cert-code {
+  padding: 2px 8px;
+  white-space: nowrap;
 }
 
 .cert-name {
